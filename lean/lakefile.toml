@@ -1,0 +1,6 @@
+name = "strip"
+version = "0.1.0"
+defaultTargets = ["Strip"]
+
+[[lean_lib]]
+name = "Strip"

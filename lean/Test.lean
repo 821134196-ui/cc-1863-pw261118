@@ -1,0 +1,17 @@
+import Std
+#check UInt8.toNat_ofNat
+#check UInt8.ofNat_toNat
+#check UInt8.toNat_le
+#check Nat.mod_lt
+#check List.zipIdx
+#check List.getElem?_eq_getElem
+#check List.length_flatMap
+#check List.flatMap
+#check List.map_map
+#check UInt8.toNat_inj
+#check UInt8.ext
+#check Nat.add_mul_mod_self_left
+#check List.drop_eq_nil_iff
+#check List.take_append_of_le_length
+#check List.take_left
+#check List.take_of_length_le
